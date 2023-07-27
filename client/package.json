@@ -1,5 +1,5 @@
 {
-  "name": "dreamlab-app",
+  "name": "@dreamlab.gg/app-client",
   "private": true,
   "type": "module",
   "scripts": {
